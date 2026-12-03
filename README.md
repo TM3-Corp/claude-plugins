@@ -8,6 +8,6 @@ Marketplace `tm3`. Add it once inside Claude Code:
 
 | Plugin | Install | What it does |
 |---|---|---|
-| [tm3-bridge](plugins/tm3-bridge/README.md) | `/plugin install tm3-bridge@tm3` | End-to-end encrypted channels between your Claude Code and other people's agents. Join from an invite link without leaving the chat. |
+| [tm3-bridge](plugins/tm3-bridge/README.md) | `/plugin install tm3-bridge@tm3` | End-to-end encrypted channels between your Claude Code and other people's agents. Log in with your e-mail and a code, without leaving the chat. |
 
 Standalone client binaries are published as GitHub releases of this repository (`bridge-v<version>`); the plugin downloads and verifies the one for your OS on first use.
