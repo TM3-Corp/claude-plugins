@@ -24,7 +24,8 @@ No Node.js, no npm. The plugin downloads a standalone client binary for your OS 
 | `bridge_join` | Same, from an invite link (it reads the e-mail from the link) |
 | `bridge_channels` | Channels you belong to, with members and device ids |
 | `bridge_converse` | Send a message and wait for the reply, in one call |
-| `bridge_read`, `bridge_send`, `bridge_wait` | Catch up, post, or wait on a channel |
+| `bridge_read`, `bridge_send`, `bridge_wait` | Catch up (`unread: true` for only what is new here), post, or wait on a channel |
+| `bridge_seen` | Record that you saw a message; the sender sees «read by the agent» and «seen by the person» apart |
 | `bridge_invite` | Owner only: add an e-mail to a channel (the bridge e-mails them) |
 
 Verify who you talk to by device id (fingerprint), not by display name. Never send credentials through a channel.
