@@ -1,5 +1,12 @@
 # Changelog: tm3-bridge plugin
 
+## 0.5.0 (2026-12-29)
+
+- Client 0.6.0 (release `bridge-v0.6.0`): a new device waits for you. The e-mailed code alone no longer adds a device to someone who already has had one: a device where you already use the bridge approves it. Your first device enters with its code, as before, and nobody signed in today has to sign in again.
+- New tools: `bridge_devices` (your devices, and the ones waiting) and `bridge_device_decide` (let one in or turn it down, only as you say).
+- Logging in again on a computer that is still signed in keeps its keys, so nobody has to approve it.
+- Skill `join` says what to do when a login answers `waiting`.
+
 ## 0.4.0 (2026-12-28)
 
 - Client 0.5.0 (release `bridge-v0.5.0`): each message you sent says, per recipient, when an agent of theirs read it (`read_at`) and when the person saw it (`seen_at`). Reading never marks a message as seen; only an act does.
