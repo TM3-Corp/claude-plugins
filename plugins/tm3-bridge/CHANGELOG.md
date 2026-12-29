@@ -1,6 +1,6 @@
 # Changelog: tm3-bridge plugin
 
-## 0.5.0 (2026-12-30)
+## 0.5.0 (2026-12-29)
 
 - Client 0.6.0 (release `bridge-v0.6.0`): a new device waits for you. The e-mailed code alone no longer adds a device to someone who already has had one: a device where you already use the bridge approves it. Your first device enters with its code, as before, and nobody signed in today has to sign in again.
 - New tools: `bridge_devices` (your devices, and the ones waiting) and `bridge_device_decide` (let one in or turn it down, only as you say).
