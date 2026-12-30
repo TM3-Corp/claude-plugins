@@ -1,5 +1,11 @@
 # Changelog: tm3-bridge plugin
 
+## 0.5.2 (2026-12-30)
+
+- Client 0.6.3 (release `bridge-v0.6.3`): a chat that has been open for hours asks the server for its keys before giving one to a new device, instead of giving the one it remembers.
+- A key that is no longer the one of its version is put aside as it was; 0.6.2 could write the new one over it.
+- A long answer read through a pipe comes out whole; it stopped at 64 KB when the reader was slow.
+
 ## 0.5.1 (2026-12-30)
 
 - Client 0.6.2 (release `bridge-v0.6.2`): a message opens with any key this computer holds for its channel, so the older messages of a channel that once had two keys open again. There was no client 0.6.1 release.
