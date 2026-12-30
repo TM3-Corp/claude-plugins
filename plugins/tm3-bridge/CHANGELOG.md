@@ -1,5 +1,11 @@
 # Changelog: tm3-bridge plugin
 
+## 0.5.1 (2026-12-30)
+
+- Client 0.6.2 (release `bridge-v0.6.2`): a message opens with any key this computer holds for its channel, so the older messages of a channel that once had two keys open again. There was no client 0.6.1 release.
+- A key this computer makes counts only once the server took it. One left by an older version is put aside, never deleted.
+- Signing in again on the same computer gives its keys back to the server, so nobody else has to be online.
+
 ## 0.5.0 (2026-12-29)
 
 - Client 0.6.0 (release `bridge-v0.6.0`): a new device waits for you. The e-mailed code alone no longer adds a device to someone who already has had one: a device where you already use the bridge approves it. Your first device enters with its code, as before, and nobody signed in today has to sign in again.
